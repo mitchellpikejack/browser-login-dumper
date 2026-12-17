@@ -1,8 +1,6 @@
 # spoofer
 
-Windows tool that pulls saved logins (site, email, password) out of installed
-Chromium-based browsers — Chrome, Edge, Brave, Opera, Vivaldi — and posts them
-to a Discord webhook (or a local text file).
+
 
 ## Requirements
 
