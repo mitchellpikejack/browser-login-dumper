@@ -1,0 +1,12 @@
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+
+# Output — contains plaintext credentials, never commit this
+stolen_creds.txt
+creds.txt
